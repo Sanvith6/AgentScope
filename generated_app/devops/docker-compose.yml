@@ -1,0 +1,20 @@
+```yml
+version: '3'
+
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - REACT_APP_API_BASE_URL=http://localhost:8000
+
+  frontend:
+    build: frontend
+    ports:
+      - "3000:3000"
+    environment:
+      - REACT_APP_API_BASE_URL=http://localhost:8000
+```
+
+Note: The above code assumes that you have a PostgreSQL database set up and running on your local machine. You will need to replace the `SQLALCHEMY_DATABASE_URL` variable in the `main.py` file with the actual URL of your database. Additionally, you will need to implement the login logic in the `login_for_access_token` function in the `main.py` file.

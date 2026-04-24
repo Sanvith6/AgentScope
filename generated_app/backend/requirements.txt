@@ -1,0 +1,9 @@
+```
+fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+sqlalchemy-utils
+psycopg2-binary
+python-jose
+```
